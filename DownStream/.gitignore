@@ -1,0 +1,24 @@
+# Downloaded datasets and generated model checkpoints
+/data/
+/checkpoints_presentation/
+/checkpoints_reduced/
+*.pth
+*.pt
+*.ckpt
+
+# Python and Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local virtual environments and settings
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
